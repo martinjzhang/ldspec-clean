@@ -1,8 +1,10 @@
-# LDSPEC
+# LDSPEC (clean version)
 LDSPEC (LD SNP-pair effect correlation regression) is a method for estimating the correlation of causal disease effect sizes for pairs of nearby SNPs, depending on their functional annotations. 
+This repository supersedes the orignal repository https://github.com/martinjzhang/LDSPEC and contains a cleaned version of the code, with test data and notebook outputs removed. 
 
 ### Reference
-[Zhang, et al. "Pervasive correlations between causal disease effects of proximal SNPs vary with functional annotations and implicate stabilizing selection"](XX), preprint, 2023.
+- Publication: [Zhang, et al. "Correlations between causal effect sizes of proximal SNPs vary with functional annotations and implicate stabilizing selection"](XX), Nature Genetics, 2026.
+- Preprint: [Zhang, et al. "Pervasive correlations between causal disease effects of proximal SNPs vary with functional annotations and implicate stabilizing selection"](https://pubmed.ncbi.nlm.nih.gov/38106023/), preprint, 2023.
 
 ### Versions
 - [v0.0.4](https://github.com/martinjzhang/LDSPEC/tree/v0.0.4): beta version accompanying the initial submission. 
@@ -16,12 +18,12 @@ See [experiments](https://github.com/martinjzhang/LDSPEC/tree/main/experiments) 
 ## Using LDSPEC
 ### Installation 
 
-    git clone https://github.com/martinjzhang/LDSPEC.git 
-    cd LDSPEC
+    git clone https://github.com/martinjzhang/ldspec-clean.git 
+    cd ldspec-clean
     pip install -e .
 
 ### Usage
-Please check out this [self-contained example](https://github.com/martinjzhang/LDSPEC/blob/main/experiments/job.example/readme.md) for steps of LDSPEC and inputs and outputs in each step. 
+Please check out this [self-contained example](https://github.com/martinjzhang/ldspec-clean/blob/main/experiments/job.example/readme.md) for steps of LDSPEC and inputs and outputs in each step. 
 
 LDSPEC consists of many steps and may be tricky to run. We are working hard to make it more user-friendly. Let us know if you have any questions or suggestions for the software.
 
