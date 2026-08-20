@@ -1,9 +1,9 @@
 # LDSPEC (clean version)
 LDSPEC (LD SNP-pair effect correlation regression) is a method for estimating the correlation of causal disease effect sizes for pairs of nearby SNPs, depending on their functional annotations. 
-This repository supersedes the orignal repository https://github.com/martinjzhang/LDSPEC and contains a cleaned version of the code, with test data and notebook outputs removed. 
+This repository supersedes the original repository https://github.com/martinjzhang/LDSPEC and contains a cleaned version of the code, with test data and notebook outputs removed. 
 
 ### Reference
-- Publication: [Zhang, et al. "Correlations between causal effect sizes of proximal SNPs vary with functional annotations and implicate stabilizing selection"](XX), Nature Genetics, 2026.
+- Publication: [Zhang, et al. "Correlations between causal effect sizes of proximal SNPs vary with functional annotations and implicate stabilizing selection"](https://www.nature.com/articles/s41588-026-02712-w), Nature Genetics, 2026.
 - Preprint: [Zhang, et al. "Pervasive correlations between causal disease effects of proximal SNPs vary with functional annotations and implicate stabilizing selection"](https://pubmed.ncbi.nlm.nih.gov/38106023/), preprint, 2023.
 
 ### Versions
